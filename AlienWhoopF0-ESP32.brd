@@ -1447,7 +1447,6 @@ Note, that not all DRC settings must be set by the manufacturer. Several can be 
 <contactref element="U7" pad="3"/>
 <contactref element="U7" pad="11"/>
 <via x="9.252240625" y="16.941509375" extent="1-16" drill="0.35" />
-<via x="18.415" y="15.875" extent="1-16" drill="0.35" />
 <via x="5.715" y="2.54" extent="1-16" drill="0.35" />
 <via x="9.360625" y="10.789375" extent="1-16" drill="0.35" />
 <via x="8.255" y="19.84375" extent="1-16" drill="0.35" />
