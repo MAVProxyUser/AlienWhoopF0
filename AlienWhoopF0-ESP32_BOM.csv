@@ -1,5 +1,5 @@
 Status,Qty,Refs,Value,MPN,Package,Notes
-NEW,1,U2,ESP32-WROOM-32E,ESP32-WROOM-32E-N4,ESP32-WROOM-32E,Espressif module; antenna must overhang board edge; replaces STM32F030F4P6TR
+NEW,1,U2,ESP32-MINI-1,ESP32-MINI-1-N4,ESP32-MINI-1,Espressif module (ESP32-U4WDH dual-core 240MHz + 4MB flash); antenna overhangs board edge; replaces STM32F030F4P6TR AND the FE03-1 prog header (module sits there; flash via TXD0/RXD0/GND pads); IO16/IO17 do not exist - RX/TX pads use IO9/IO10
 NEW,1,U7,TPS63001,TPS63001DRCR,VSON-10 3x3,Fixed 3.3V buck-boost direct from 1S; replaces TPS63061DSCR + AP2210 LDO; NOTE different footprint than TPS63061
 NEW,1,L1,2.2uH,DFE201612E-2R2M=P2,DFE201612E,Replaces 1uH DFE201612E-1R0M=P2 (same footprint family)
 NEW,1,R11,10K,RC0402FR-0710KL,0402,EN pullup (ESP32 EN has no internal pullup)
